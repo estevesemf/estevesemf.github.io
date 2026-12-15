@@ -5,9 +5,9 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="description"
-    content="Esteves Emmanuel: desenvolvimento web, engenharia e análise de dados. Interfaces, SQL, arquitetura e projetos com foco em clareza, performance e qualidade.">
-  <title>Esteves Emmanuel | Web e Dados</title>
-  <link rel="stylesheet" href="styles.css?v=20261106-2">
+    content="Esteves Emmanuel, graduando em Ciência da Computação na UFRJ. Projetos em Python, bancos de dados, compiladores e visualização de dados.">
+  <title>Esteves Emmanuel | Computação e dados</title>
+  <link rel="stylesheet" href="styles.css?v=20261215">
 </head>
 
 <body>
@@ -106,11 +106,12 @@
 
   <header class="hero">
     <nav class="topbar">
-      <a class="brand" href="#top">Dev Portfolio</a>
+      <a class="brand" href="#top">Portfólio acadêmico</a>
       <div class="topbar-links">
-        <a href="#about">Sobre</a>
-        <a href="#skills">Skills</a>
+        <a href="#about">Experiência</a>
         <a href="#projects">Projetos</a>
+        <a href="#skills">Laboratórios</a>
+        <a href="#education">Formação</a>
         <a href="#contact">Contato</a>
       </div>
     </nav>
@@ -118,40 +119,39 @@
     <div class="hero-grid" id="top">
       <section class="hero-copy">
         <h1 id="fullName" class="editable-field" data-editable>Esteves Emmanuel</h1>
-        <p id="jobTitle" class="hero-title editable-field" data-editable>Desenvolvimento web e engenharia de dados.</p>
+        <p id="jobTitle" class="hero-title editable-field" data-editable>Ciência da Computação na UFRJ</p>
         <p id="shortBio" class="hero-summary editable-field" data-editable>
-          Construo aplicações e soluções analíticas com atenção à experiência de uso, à performance e à qualidade
-          dos dados. No LabMA-UFRJ, aproximo pesquisa e prática; nos projetos web, conecto interfaces, bancos de dados
-          e publicação.
+          Trabalho com engenharia de dados no LabMA da UFRJ. Uso Python e SQL para validar
+          dados e otimizar consultas. Busco oportunidades em engenharia de dados e desenvolvimento fullstack.
         </p>
 
         <div class="hero-meta">
           <span id="locationText" class="meta-pill editable-field" data-editable>Rio de Janeiro, RJ · Remoto/Híbrido</span>
-          <span class="meta-pill">TypeScript, Next.js, Python e SQL</span>
-          <span class="meta-pill">Graduação em curso · UFRJ</span>
+          <span class="meta-pill">Graduação em curso</span>
         </div>
 
         <div class="hero-actions">
-          <a id="heroGithub" class="btn btn-primary hero-link editable-link" data-link-label="Link do GitHub"
+          <a class="btn btn-primary" href="#projects">Ver projetos</a>
+          <a id="heroResume" class="btn btn-ghost hero-link editable-link" data-link-label="Link do currículo PDF"
+            href="curriculo.pdf" target="_blank" rel="noopener noreferrer">Currículo em PDF</a>
+          <a id="heroGithub" class="btn btn-ghost hero-link editable-link" data-link-label="Link do GitHub"
             href="https://github.com/estevesemf" target="_blank" rel="noreferrer">GitHub</a>
           <a id="heroLinkedin" class="btn btn-ghost hero-link editable-link" data-link-label="Link do LinkedIn"
             href="https://www.linkedin.com/in/esteves-emmanuel-41048759/" target="_blank" rel="noreferrer">LinkedIn</a>
-          <a id="heroResume" class="btn btn-ghost hero-link editable-link" data-link-label="Link do currículo PDF"
-            aria-disabled="true">Currículo em breve</a>
         </div>
 
         <div class="hero-stats">
           <article class="stat-card">
             <span id="projectCount" class="stat-value">4</span>
-            <span class="stat-label">projetos entre cultura, dados e aplicações web</span>
+            <span class="stat-label">projetos em destaque</span>
           </article>
           <article class="stat-card">
             <span class="stat-value">SQL</span>
             <span class="stat-label">modelagem, qualidade e desempenho de consultas</span>
           </article>
           <article class="stat-card">
-            <span class="stat-value">UI</span>
-            <span class="stat-label">interfaces claras e visualização de dados</span>
+            <span class="stat-value">Python</span>
+            <span class="stat-label">cálculo numérico e aprendizado de máquina</span>
           </article>
         </div>
       </section>
@@ -160,9 +160,9 @@
         <div class="portrait-collage">
           <img id="profilePhoto" class="profile-photo profile-photo-main" src="perfil.jpg" alt="Foto de perfil">
           <div class="collage-note" aria-label="Focos profissionais">
-            <span>Web</span>
+            <span>Python</span>
             <span>Dados</span>
-            <span>Deploy</span>
+            <span>SQL</span>
           </div>
         </div>
         <div class="profile-contact-panel" aria-label="Disponibilidade e contato rápido">
@@ -173,8 +173,8 @@
               <span class="status-badge-dot"></span>
             </span>
             <span class="status-badge-content">
-              <span class="status-badge-label">Open to Work</span>
-              <span id="profileTag" class="status-badge-sub editable-field" data-editable>Disponível para oportunidades</span>
+              <span class="status-badge-label">Disponível para trabalhar</span>
+              <span id="profileTag" class="status-badge-sub editable-field" data-editable>Dados e desenvolvimento fullstack</span>
             </span>
           </button>
           <div id="profileContactActions" class="profile-contact-actions" aria-hidden="true">
@@ -189,10 +189,9 @@
           </div>
         </div>
         <div class="hero-card-copy">
-          <p class="card-label">Resumo profissional</p>
+          <p class="card-label">Interesse de pesquisa</p>
           <p id="aboutLead" class="editable-field" data-editable>
-            Entre dados e produto: arquitetura com critério, interfaces com identidade e soluções que possam
-            ser verificadas, mantidas e melhoradas.
+            Como acelerar consultas sem perder a capacidade de verificar de onde veio cada resultado?
           </p>
         </div>
       </aside>
@@ -202,119 +201,87 @@
   <main class="page">
     <section id="about" class="section section-intro">
       <div class="section-heading">
-        <h2>Sobre mim</h2>
+        <h2>Experiência</h2>
       </div>
       <div class="intro-grid">
-        <p id="aboutText" class="intro-text editable-field" data-editable>
-          Atuo com desenvolvimento web, arquitetura, engenharia e análise de dados. Gosto de transformar problemas
-          complexos em soluções eficientes, combinando criatividade, pesquisa e decisões apoiadas em evidências.
-          No LabMA-UFRJ, trabalho com processamento de grandes volumes, qualidade de dados e desempenho de consultas
-          SQL. Nos projetos web, levo esse cuidado à experiência de uso, às integrações e ao design: interfaces
-          claras, bonitas e elegantes. Busco técnicas atuais para construir e melhorar projetos, sem perder de
-          vista a segurança, a governança e a manutenção.
-        </p>
+        <div class="intro-method labma">
+          <h3>LabMA · Engenharia de dados na UFRJ</h3>
+          <p id="aboutText" class="intro-text editable-field" data-editable>
+            Participo da migração de regras de validação de Python para SQL. Comparo os resultados
+            das duas implementações para identificar divergências e investigo como reduzir o tempo
+            de processamento em lote sem perder a rastreabilidade dos dados.
+          </p>
+          <p>Na arquitetura analítica, propus combinar DuckDB para transformar dados e ClickHouse para
+            consultá-los. O projeto também usa PostgreSQL e Apache Iceberg.</p>
+        </div>
         <aside class="intro-method" aria-labelledby="methodTitle">
-          <h3 id="methodTitle">Como trabalho</h3>
-          <p>Escolho ferramentas pelo problema, equilibrando desempenho, custo e disponibilidade: de DuckDB com
-            ClickHouse a Convex ou Supabase, conforme o contexto.</p>
-          <p>Coordeno Claude e Codex com subagentes e MCP para pesquisar, implementar e revisar. Decisões próprias,
-            testes e evidências orientam o que fica.</p>
+          <h3 id="methodTitle">Desenvolvimento fullstack</h3>
+          <p>Na Vitrine, reuni modelos de lojas com catálogo, pedidos e gestão de estoque.
+            Trabalho com TypeScript, React e Next.js, com apoio de IA na implementação e nos testes.</p>
+          <p><a href="https://sites.estevesmelo.me/">Conhecer a Vitrine</a></p>
         </aside>
-      </div>
-    </section>
-
-    <section id="skills" class="section section-showcase">
-      <div class="section-heading">
-        <h2>Skills</h2>
-      </div>
-      <div class="showcase-grid">
-        <article class="showcase-card accent-neutral">
-          <p class="showcase-kicker">Frontend e design</p>
-          <h3>Interfaces que unem forma e função</h3>
-          <p>React, Next.js e TypeScript em interfaces responsivas, dashboards e aplicações com recursos offline.
-            Também trabalho com PHP e integração de APIs, buscando unir identidade visual, navegação clara e
-            necessidades reais do produto.</p>
-        </article>
-        <article class="showcase-card accent-gold">
-          <p class="showcase-kicker">Engenharia e análise de dados</p>
-          <h3>Performance com dados confiáveis</h3>
-          <p>SQL e Python para processamento em lote, modelagem, otimização de consultas e testes de paridade.
-            PostgreSQL, DuckDB, ClickHouse e Iceberg em arquiteturas analíticas, com atenção a particionamento,
-            qualidade, governança e rastreabilidade.</p>
-        </article>
-        <article class="showcase-card accent-green">
-          <p class="showcase-kicker">Backend, segurança e deploy</p>
-          <h3>Arquitetura e entrega com critério</h3>
-          <p>APIs, autenticação, controle de acesso e isolamento de dados por usuário ou loja. Revisões de segurança,
-            testes e Docker Compose fazem parte dos projetos, com escolhas entre Convex, Supabase e PostgreSQL
-            conforme as regras, a infraestrutura e a manutenção.</p>
-        </article>
       </div>
     </section>
 
     <section id="projects" class="section section-projects">
       <div class="section-heading project-heading">
-        <h2>Projetos em destaque</h2>
-        <p class="section-copy">Dados, cultura e produtos web, desenvolvidos com assistência de IA.
-          Aplicações disponíveis e demonstrações em preparação estão identificadas em cada projeto.</p>
+        <h2>Projetos</h2>
+        <p class="section-copy">Quatro trabalhos da graduação e um projeto pessoal de dados. Cada um parte
+          de uma pergunta e mostra o que o código descobriu.</p>
       </div>
 
       <div id="projectsList" class="projects-showcase" data-active-project="0">
-        <div class="project-stage" aria-label="Preview visual dos projetos">
+        <div class="project-stage" aria-label="Prévia dos projetos">
           <div class="project-frame">
             <article class="project-poster is-active" data-index="0" data-project-poster>
-              <div class="poster-art" data-variant="court" aria-hidden="true">
-                <img class="poster-preview" src="assets/img/projetos/warriors.webp" alt="" width="1280" height="900">
-                <span class="poster-crop poster-crop-a"></span>
-                <span class="poster-crop poster-crop-b"></span>
-                <span class="poster-crop poster-crop-c"></span>
-                <span class="poster-line poster-line-a"></span>
-                <span class="poster-line poster-line-b"></span>
+              <div class="poster-art has-preview" data-variant="agro" aria-hidden="true">
+                <img class="poster-preview" src="assets/img/projetos/eventos.webp" alt="" loading="lazy">
               </div>
               <div class="poster-caption">
                 <span class="poster-count">01</span>
-                <p class="poster-eyebrow">Data storytelling</p>
-                <h3 class="poster-title">Warriors · The Curry Effect</h3>
+                <p class="poster-eyebrow">Bancos de Dados II</p>
+                <h3 class="poster-title">Eventos urbanos</h3>
               </div>
             </article>
             <article class="project-poster" data-index="1" data-project-poster>
-              <div class="poster-art" data-variant="culture" aria-hidden="true">
-                <img class="poster-preview" src="assets/img/projetos/januaria.webp" alt="" width="1280" height="900" loading="lazy">
-                <span class="poster-crop poster-crop-a"></span>
-                <span class="poster-crop poster-crop-b"></span>
-                <span class="poster-crop poster-crop-c"></span>
-                <span class="poster-line poster-line-a"></span>
-                <span class="poster-line poster-line-b"></span>
+              <div class="poster-art has-preview" data-variant="court" aria-hidden="true">
+                <img class="poster-preview" src="assets/img/projetos/oraculo.webp" alt="" loading="lazy">
               </div>
               <div class="poster-caption">
                 <span class="poster-count">02</span>
-                <p class="poster-eyebrow">Site cultural</p>
-                <h3 class="poster-title">Travessias de Januária</h3>
+                <p class="poster-eyebrow">Computação científica</p>
+                <h3 class="poster-title">Oráculo</h3>
               </div>
             </article>
             <article class="project-poster" data-index="2" data-project-poster>
-              <div class="poster-art" data-variant="agro" aria-hidden="true">
-                <img class="poster-preview" src="assets/img/projetos/agrostore.webp" alt="" width="1280" height="900" loading="lazy">
+              <div class="poster-art has-preview" data-variant="lab" aria-hidden="true">
+                <img class="poster-preview" src="assets/img/projetos/compilador.webp" alt="" loading="lazy">
               </div>
               <div class="poster-caption">
                 <span class="poster-count">03</span>
-                <p class="poster-eyebrow">SaaS para o comércio</p>
-                <h3 class="poster-title">Agrostore</h3>
+                <p class="poster-eyebrow">Compiladores</p>
+                <h3 class="poster-title">Analisador léxico</h3>
               </div>
             </article>
-
             <article class="project-poster" data-index="3" data-project-poster>
-              <div class="poster-art" data-variant="lab" aria-hidden="true">
-                <span class="poster-crop poster-crop-a"></span>
-                <span class="poster-crop poster-crop-b"></span>
-                <span class="poster-crop poster-crop-c"></span>
-                <span class="poster-line poster-line-a"></span>
-                <span class="poster-line poster-line-b"></span>
+              <div class="poster-art has-preview" data-variant="culture" aria-hidden="true">
+                <img class="poster-preview" src="assets/img/projetos/bolha.webp" alt="" loading="lazy">
               </div>
               <div class="poster-caption">
                 <span class="poster-count">04</span>
-                <p class="poster-eyebrow">Aplicação web</p>
-                <h3 class="poster-title">Agendamento</h3>
+                <p class="poster-eyebrow">Métodos numéricos</p>
+                <h3 class="poster-title">Bolha no xampu</h3>
+              </div>
+            </article>
+
+            <article class="project-poster" data-index="4" data-project-poster>
+              <div class="poster-art has-preview" data-variant="hoops" aria-hidden="true">
+                <img class="poster-preview" src="assets/img/projetos/warriors-grafico.webp" alt="" loading="lazy">
+              </div>
+              <div class="poster-caption">
+                <span class="poster-count">05</span>
+                <p class="poster-eyebrow">Visualização de dados</p>
+                <h3 class="poster-title">Warriors · The Curry Effect</h3>
               </div>
             </article>
 
@@ -327,94 +294,158 @@
                 aria-label="Ir para o projeto 3">03</button>
               <button class="project-nav-button" type="button" data-project-target="3"
                 aria-label="Ir para o projeto 4">04</button>
+              <button class="project-nav-button" type="button" data-project-target="4"
+                aria-label="Ir para o projeto 5">05</button>
             </div>
           </div>
         </div>
 
         <div class="project-story-list">
           <article class="project-card is-active" data-index="0" data-project-step
-            data-preview="assets/img/projetos/warriors.webp" data-variant="court">
+            data-preview-alt="Consulta geográfica em um raio de 5 km: 3,6 ms para mil registros, 89,8 ms para 50 mil e 244,3 ms para 100 mil."
+            data-preview="assets/img/projetos/eventos.webp" data-variant="agro">
             <p class="project-number" aria-hidden="true">01</p>
             <div class="project-top">
-              <span class="project-badge editable-field" data-editable>Data storytelling</span>
-              <h3 class="project-title editable-field" data-editable>Warriors · The Curry Effect</h3>
+              <span class="project-badge editable-field" data-editable>Bancos de Dados II</span>
+              <h3 class="project-title editable-field" data-editable>Eventos urbanos</h3>
             </div>
-            <p class="project-type editable-field" data-editable>O impacto de Stephen Curry contado por dados</p>
-            <p class="project-description editable-field" data-editable>Uma narrativa sobre a transformação dos Warriors,
-              combinando temporadas, eventos e indicadores em gráficos interativos. Os dados vêm de consultas SQL
-              servidas por uma API em PHP, com linha do tempo e comparativos por era.</p>
-            <p class="project-stack editable-field" data-editable>PHP, PostgreSQL (Neon), SQL, ECharts e Docker;
-              publicado na Vercel.</p>
+            <p class="project-type editable-field" data-editable>O que acontece quando o servidor principal cai?</p>
+            <p class="project-description editable-field" data-editable>Um sistema de ocorrências da cidade não pode parar
+              porque uma máquina falhou. O projeto gera até 100 mil eventos e os consulta por tipo, período e raio
+              geográfico: buscar tudo num raio de 5 km leva 244 ms no volume máximo. No teste de falha, o nó
+              principal do MongoDB foi derrubado, outro dos três nós assumiu a escrita e o registro gravado antes
+              da queda continuou disponível.</p>
+            <p class="project-stack editable-field" data-editable>Python, MongoDB com réplicas, índices geoespaciais e Docker Compose.</p>
             <div class="project-links">
-              <a href="https://github.com/estevesemf/warriors-curry-impact" target="_blank" rel="noopener noreferrer"
+              <a href="https://github.com/estevesemf/trabalho-bd2-final" target="_blank" rel="noopener noreferrer"
                 class="project-link editable-link" data-link-label="Repositório do projeto">Código no GitHub</a>
-              <a href="https://warriors-two.vercel.app/" target="_blank" rel="noopener noreferrer" class="project-link ghost editable-link"
-                data-link-label="Demo do projeto">Ver aplicação</a>
+              <a href="https://github.com/estevesemf/trabalho-bd2-site" target="_blank" rel="noopener noreferrer"
+                class="project-link ghost editable-link" data-link-label="Material do projeto">Código do painel</a>
             </div>
           </article>
 
           <article class="project-card" data-index="1" data-project-step
-            data-preview="assets/img/projetos/januaria.webp" data-variant="culture">
+            data-preview-alt="Projeção por PCA das 200 palavras em cinco grupos: animais, profissões, países, frutas e esportes."
+            data-preview="assets/img/projetos/oraculo.webp" data-variant="court">
             <p class="project-number" aria-hidden="true">02</p>
             <div class="project-top">
-              <span class="project-badge editable-field" data-editable>Site cultural</span>
-              <h3 class="project-title editable-field" data-editable>Travessias de Januária</h3>
+              <span class="project-badge editable-field" data-editable>Computação científica</span>
+              <h3 class="project-title editable-field" data-editable>Oráculo</h3>
             </div>
-            <p class="project-type editable-field" data-editable>Memória, arte e cultura do norte de Minas</p>
-            <p class="project-description editable-field" data-editable>Site cultural sobre Januária, com história,
-              artistas, patrimônio, feiras e comunidades quilombolas. O painel permite que a equipe publique textos,
-              organize galerias e escolha molduras para as imagens sem editar código.</p>
-            <p class="project-stack editable-field" data-editable>PHP 8, SQLite, Bootstrap 5, JavaScript,
-              painel de conteúdo e galerias responsivas.</p>
+            <p class="project-type editable-field" data-editable>Um programa consegue adivinhar a palavra em que você pensou?</p>
+            <p class="project-description editable-field" data-editable>Um jogo de adivinhação que trabalha com o significado
+              das palavras, não com as letras. Cada uma das 200 palavras vira um vetor de 100 números, e o K-Means
+              encontra sozinho cinco grupos: animais, profissões, países, frutas e esportes. Depois que o jogador
+              confirma o grupo, o programa estreita o palpite dentro dele. O mapa mostra os grupos separados no
+              plano. Trabalho em equipe.</p>
+            <p class="project-stack editable-field" data-editable>Python, NumPy, vetores GloVe e scikit-learn (K-Means e PCA).</p>
             <div class="project-links">
-              <a class="project-link editable-link" data-link-label="Repositório do projeto"
-                data-unavailable-label="Código privado" aria-disabled="true">Código privado</a>
-              <a href="https://januaria.estevesmelo.me/" target="_blank" rel="noopener noreferrer"
-                class="project-link ghost editable-link" data-link-label="Demo do projeto">Visitar site</a>
+              <a aria-disabled="true"
+                class="project-link editable-link" data-link-label="Repositório do projeto">Código em breve</a>
+              <a href="assets/img/projetos/oraculo.webp" target="_blank" rel="noopener noreferrer"
+                class="project-link ghost editable-link" data-link-label="Material do projeto">Ver mapa semântico</a>
             </div>
           </article>
 
           <article class="project-card" data-index="2" data-project-step
-            data-preview="assets/img/projetos/agrostore.webp" data-variant="agro">
+            data-preview-alt="Etapas de um compilador: código-fonte, análise léxica, análise sintática, semântica e geração de código. A análise léxica, feita neste projeto, transforma 12 + 7 * 3 em seis tokens."
+            data-preview="assets/img/projetos/compilador.webp" data-variant="lab">
             <p class="project-number" aria-hidden="true">03</p>
             <div class="project-top">
-              <span class="project-badge editable-field" data-editable>SaaS para o comércio</span>
-              <h3 class="project-title editable-field" data-editable>Agrostore</h3>
+              <span class="project-badge editable-field" data-editable>Compiladores</span>
+              <h3 class="project-title editable-field" data-editable>Analisador léxico</h3>
             </div>
-            <p class="project-type editable-field" data-editable>Catálogo e gestão para lojas agropecuárias</p>
-            <p class="project-description editable-field" data-editable>Plataforma para várias lojas, com catálogo,
-              busca, carrinho e pedidos por WhatsApp. O lojista gerencia produtos, estoque e importação por CSV em
-              seu painel. Demonstração pública em preparação.</p>
-            <p class="project-stack editable-field" data-editable>Next.js, React, TypeScript e Convex.
-              Catálogo multi-tenant, autenticação por loja e gestão de produtos.</p>
+            <p class="project-type editable-field" data-editable>Como um compilador começa a entender um programa?</p>
+            <p class="project-description editable-field" data-editable>Antes de calcular 12 + 7 * 3, o compilador precisa
+              saber que 12 é um número e + é uma soma. Este projeto é essa primeira etapa: em Java, ele lê a linha
+              digitada e usa expressões regulares para separar números decimais, hexadecimais e seis operadores
+              em tokens. A próxima etapa é a análise sintática, que monta a árvore e decide que a multiplicação
+              vem antes da soma.</p>
+            <p class="project-stack editable-field" data-editable>Java, expressões regulares e análise léxica.</p>
             <div class="project-links">
-              <a class="project-link editable-link" data-link-label="Repositório do projeto"
-                data-unavailable-label="Código privado" aria-disabled="true">Código privado</a>
-              <a class="project-link ghost editable-link" data-link-label="Demo do projeto"
-                aria-disabled="true">Demo em breve</a>
+              <a href="https://github.com/estevesemf/Compilador" target="_blank" rel="noopener noreferrer"
+                class="project-link editable-link" data-link-label="Repositório do projeto">Código no GitHub</a>
+              <a href="assets/img/projetos/compilador.webp" target="_blank" rel="noopener noreferrer"
+                class="project-link ghost editable-link" data-link-label="Material do projeto">Ver etapas</a>
             </div>
           </article>
 
-          <article class="project-card" data-index="3" data-project-step data-variant="lab">
+          <article class="project-card" data-index="3" data-project-step
+            data-preview-alt="Velocidade de uma bolha de ar no xampu ao longo do tempo: metade da velocidade final em 93 nanossegundos, 99% em 484 e velocidade limite perto de 1,30 milímetro por segundo."
+            data-preview="assets/img/projetos/bolha.webp" data-variant="culture">
             <p class="project-number" aria-hidden="true">04</p>
             <div class="project-top">
-              <span class="project-badge editable-field" data-editable>Aplicação web</span>
-              <h3 class="project-title editable-field" data-editable>Agendamento</h3>
+              <span class="project-badge editable-field" data-editable>Métodos numéricos</span>
+              <h3 class="project-title editable-field" data-editable>Bolha no xampu</h3>
             </div>
-            <p class="project-type editable-field" data-editable>Agenda online para profissionais autônomos</p>
-            <p class="project-description editable-field" data-editable>O cliente escolhe serviço, profissional e horário
-              sem criar conta. No painel, o profissional organiza a agenda, define disponibilidade, bloqueia horários e
-              acompanha atendimentos. Demonstração pública em preparação.</p>
-            <p class="project-stack editable-field" data-editable>Next.js, React, TypeScript, Convex e FullCalendar.
-              Integrações de e-mail e Google Calendar em validação.</p>
+            <p class="project-type editable-field" data-editable>Quando uma bolha para de acelerar?</p>
+            <p class="project-description editable-field" data-editable>Uma bolha de ar sobe no frasco empurrada pelo empuxo,
+              enquanto o xampu, viscoso, a freia cada vez mais. O programa resolve essa equação com três métodos:
+              Euler, Euler aperfeiçoado e Runge-Kutta 4. Os três chegam à mesma velocidade limite, 1,30 mm/s, e o
+              gráfico mostra o momento em que as duas forças se equilibram. O repositório também tem estudos de
+              erro de arredondamento e o Simplex de duas fases.</p>
+            <p class="project-stack editable-field" data-editable>Python, equações diferenciais e métodos de Runge-Kutta.</p>
             <div class="project-links">
-              <a class="project-link editable-link" data-link-label="Repositório do projeto"
-                data-unavailable-label="Código privado" aria-disabled="true">Código privado</a>
-              <a class="project-link ghost editable-link" data-link-label="Demo do projeto" aria-disabled="true">Demo em
-                breve</a>
+              <a href="https://github.com/estevesemf/projetos_python" target="_blank" rel="noopener noreferrer"
+                class="project-link editable-link" data-link-label="Repositório do projeto">Código no GitHub</a>
+              <a href="https://colab.research.google.com/drive/1ReyRu8pV7A2v9SSniiPPCjnX00rsop8d?usp=sharing" target="_blank" rel="noopener noreferrer"
+                class="project-link ghost editable-link" data-link-label="Material do projeto">Abrir no Colab</a>
+            </div>
+          </article>
+
+          <article class="project-card" data-index="4" data-project-step
+            data-preview-alt="Aproveitamento dos Warriors por temporada de 1994 a 2026: abaixo de 50% quase sempre antes de 2009 e quatro títulos depois da chegada de Stephen Curry, com o recorde de 73 vitórias e 9 derrotas."
+            data-preview="assets/img/projetos/warriors-grafico.webp" data-variant="hoops">
+            <p class="project-number" aria-hidden="true">05</p>
+            <div class="project-top">
+              <span class="project-badge editable-field" data-editable>Visualização de dados</span>
+              <h3 class="project-title editable-field" data-editable>Warriors · The Curry Effect</h3>
+            </div>
+            <p class="project-type editable-field" data-editable>O que mudou nos Warriors depois de Stephen Curry?</p>
+            <p class="project-description editable-field" data-editable>Nas 15 temporadas antes dele, o time foi aos playoffs
+              uma única vez. Depois do draft de 2009 vieram cinco finais seguidas, o recorde de 73 vitórias e quatro
+              títulos até 2022. O painel conta essa virada em gráficos interativos: os dados, reunidos à mão, ficam
+              no PostgreSQL, e uma API em PHP os entrega ao ECharts. Projeto pessoal, feito com apoio de IA.</p>
+            <p class="project-stack editable-field" data-editable>PostgreSQL, SQL com views, PHP, ECharts e Docker.</p>
+            <div class="project-links">
+              <a href="https://github.com/estevesemf/warriors-curry-impact" target="_blank" rel="noopener noreferrer"
+                class="project-link editable-link" data-link-label="Repositório do projeto">Código no GitHub</a>
+              <a href="https://warriors-two.vercel.app/" target="_blank" rel="noopener noreferrer"
+                class="project-link ghost editable-link" data-link-label="Material do projeto">Ver aplicação</a>
             </div>
           </article>
         </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section">
+      <div class="section-heading">
+        <h2>Laboratórios e algoritmos</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item">
+          <p class="timeline-period">C</p>
+          <h3>Computação concorrente</h3>
+          <p class="timeline-details">Multiplicação de matrizes com threads, acesso a dados compartilhados
+            com mutex e controle da ordem de execução com semáforos.</p>
+          <a href="https://github.com/estevesemf/Computacao_Concorrente">Ver laboratórios em C</a>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-period">C++</p>
+          <h3>Programação dinâmica</h3>
+          <p class="timeline-details">No problema Cutting Sticks, a ordem dos cortes muda o custo total.
+            A solução compara as alternativas e guarda o menor custo de cada intervalo para evitar recálculos.</p>
+          <a href="https://github.com/estevesemf/Judge">Ver soluções em C++</a>
+        </article>
+        <article class="timeline-item">
+          <p class="timeline-period">Estudo em andamento</p>
+          <h3>Redes neurais · Python e C++</h3>
+          <p class="timeline-details">Como perceber que uma rede parou de aprender? Estou estudando
+            retropropagação em uma rede com duas entradas, um neurônio oculto e uma saída.
+            O plano é programar três passos de treino em Python puro e reproduzi-los em C++20.
+            Com os mesmos pesos iniciais, vou comparar as previsões, os gradientes e a perda
+            em cada passo, inclusive quando os pesos ficam congelados.</p>
+        </article>
       </div>
     </section>
 
@@ -432,27 +463,33 @@
             engenharia de software, bancos de dados e análise de algoritmos, com foco em desempenho e otimização.</p>
         </article>
         <article class="timeline-item" data-index="1">
-          <p class="timeline-period editable-field" data-editable>Em andamento</p>
-          <h3 class="editable-field" data-editable>Fullstack e containers</h3>
-          <p class="timeline-place editable-field" data-editable>Master.dev (antigo Frontend Masters)</p>
-          <p class="timeline-details editable-field" data-editable>Estudos em React, TypeScript, Next.js e APIs.
-            Complete Intro to Containers v2 como base para Docker, volumes, redes e aplicação no laboratório;
-            orquestração com Swarm como frente de aprofundamento.</p>
+          <p class="timeline-period editable-field" data-editable>Concluído</p>
+          <h3 class="editable-field" data-editable>Técnico em Informática</h3>
+          <p class="timeline-place editable-field" data-editable>Instituto Federal do Norte de Minas Gerais (IFNMG)</p>
+          <p class="timeline-details editable-field" data-editable>Curso integrado ao ensino médio no campus Januária.</p>
         </article>
         <article class="timeline-item" data-index="2">
-          <p class="timeline-period editable-field" data-editable>Em aprofundamento</p>
+          <p class="timeline-period editable-field" data-editable>Formação complementar</p>
+          <h3 class="editable-field" data-editable>Desenvolvimento fullstack e containers</h3>
+          <p class="timeline-place editable-field" data-editable>Master.dev (antigo Frontend Masters)</p>
+          <p class="timeline-details editable-field" data-editable>React, TypeScript, Next.js e APIs.
+            Uso o curso Complete Intro to Containers v2 como referência para Docker, volumes e redes.</p>
+        </article>
+        <article class="timeline-item" data-index="3">
+          <p class="timeline-period editable-field" data-editable>Material de estudo</p>
           <h3 class="editable-field" data-editable>Dados, SQL e sistemas distribuídos</h3>
-          <p class="timeline-place editable-field" data-editable>Data Science Academy · estudos aplicados</p>
+          <p class="timeline-place editable-field" data-editable>Data Science Academy</p>
           <p class="timeline-details editable-field" data-editable>Materiais e estudos de engenharia de dados,
             processamento distribuído, SQL, segurança e alta disponibilidade, conectados aos problemas
             de qualidade, governança e performance dos projetos.</p>
         </article>
-        <article class="timeline-item" data-index="3">
+        <article class="timeline-item" data-index="4">
           <p class="timeline-period editable-field" data-editable>Em estudo</p>
-          <h3 class="editable-field" data-editable>Segurança da Informação</h3>
-          <p class="timeline-place editable-field" data-editable>Estudo aplicado aos projetos</p>
-          <p class="timeline-details editable-field" data-editable>Aprofundamento da base usada nas revisões de
-            autenticação, permissões, isolamento de dados e exposição de informações em aplicações web.</p>
+          <h3 class="editable-field" data-editable>Aprendizado de máquina e segurança</h3>
+          <p class="timeline-place editable-field" data-editable>Disciplinas da graduação</p>
+          <p class="timeline-details editable-field" data-editable>Estudos de regressão, classificação e avaliação de modelos.
+            Em Segurança da Informação, aprofundo conceitos que uso na revisão de permissões e no isolamento
+            de dados entre lojas.</p>
         </article>
       </div>
     </section>
@@ -479,18 +516,17 @@
           <a id="contactLinkedin" class="btn btn-ghost editable-link" data-link-label="Link do LinkedIn"
             href="https://www.linkedin.com/in/esteves-emmanuel-41048759/" target="_blank" rel="noreferrer">Perfil no LinkedIn</a>
           <a id="contactResume" class="btn btn-ghost editable-link" data-link-label="Link do currículo PDF"
-            aria-disabled="true">Currículo em breve</a>
+            href="curriculo.pdf" target="_blank" rel="noopener noreferrer">Currículo em PDF</a>
         </div>
       </div>
     </section>
   </main>
 
   <footer class="footer">
-    <p>&copy; <span id="currentYear"></span> <span id="footerName">Esteves Emmanuel Melo Ferreira</span>. Portfólio
-      publicado em HTML, CSS e JavaScript puro.</p>
+    <p>&copy; <span id="currentYear"></span> <span id="footerName">Esteves Emmanuel Melo Ferreira</span> · <a href="https://sites.estevesmelo.me/">Vitrine de lojas e sites</a></p>
   </footer>
 
-  <script src="script.js?v=20261106-2"></script>
+  <script src="script.js?v=20261215"></script>
 </body>
 
 </html>

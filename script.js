@@ -27,6 +27,7 @@ document.addEventListener('DOMContentLoaded', () => {
   setupProfileOpenWorkButton();
 });
 
+
 function loadFromStorage() {
   const saved = localStorage.getItem(STORAGE_KEY);
   if (!saved) return;
@@ -133,6 +134,7 @@ function getProjectsData() {
     github: item.querySelector('.project-link').getAttribute('href') || '',
     live: item.querySelector('.project-link.ghost').getAttribute('href') || '',
     preview: item.dataset.preview || '',
+    previewAlt: item.dataset.previewAlt || '',
     variant: item.dataset.variant || '',
     githubUnavailableLabel: item.querySelector('.project-link').dataset.unavailableLabel || '',
     liveLabel: item.querySelector('.project-link.ghost').textContent.trim(),
@@ -366,6 +368,7 @@ function createProjectCard(project, index) {
   article.dataset.index = index;
   article.setAttribute('data-project-step', '');
   article.dataset.preview = project.preview || '';
+  article.dataset.previewAlt = project.previewAlt || '';
   article.dataset.variant = project.variant || '';
 
   const number = document.createElement('p');
@@ -469,7 +472,7 @@ function importJSON(event) {
 
 function syncDerivedFields() {
   const fullName = getText('fullName') || 'Seu Nome Aqui';
-  document.title = `${fullName} | Portfólio`;
+  document.title = `${fullName} | Computação e dados`;
   document.getElementById('footerName').textContent = fullName;
   syncProfileContactLinks();
 }
@@ -771,6 +774,17 @@ function syncProjectPoster(card, poster, index) {
     image.remove();
   }
   art.classList.toggle('has-preview', Boolean(preview));
+
+  // Na coluna única, a figura acompanha o texto em vez de ficar no topo da lista.
+  let figure = card.querySelector('.project-figure');
+  if (!preview) {
+    figure?.remove();
+  } else if (!figure) {
+    figure = image.cloneNode();
+    figure.className = 'project-figure';
+    figure.alt = card.dataset.previewAlt || '';
+    card.querySelector('.project-top').after(figure);
+  }
 }
 
 function createProjectPoster(index) {

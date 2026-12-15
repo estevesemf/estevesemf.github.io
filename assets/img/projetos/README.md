@@ -12,3 +12,17 @@ Não são mockups gerados por IA nem comprovação de publicação em produção
   com catálogo de demonstração. Não indica operação com loja/cliente real.
 
 Atualizar com novas capturas quando os respectivos projetos forem publicados.
+
+## Pôsteres de dados (15/12/2026)
+
+Gerados por Claude a partir de SVG, renderizados em 1650×1170 e convertidos para WebP.
+Gráficos desenhados com dados reais, não ilustrações genéricas.
+
+- `bolha.webp`: curva de velocidade da bolha no xampu (RK4, h = 1 ns), recalculada
+  com `bolhas_xampu.py` de `estevesemf/projetos_python`.
+- `compilador.webp`: etapas de um compilador, com a análise léxica (feita no repositório
+  `estevesemf/Compilador`) destacada; a árvore sintática aparece tracejada como próxima etapa.
+- `warriors-grafico.webp`: aproveitamento por temporada, de
+  `warriors/data/csv/team_season_stats.csv`.
+
+`series.webp`, `lexer.webp` e `warriors.webp` deixaram de ser usados nos cards.

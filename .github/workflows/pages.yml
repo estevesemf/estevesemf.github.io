@@ -33,7 +33,7 @@ jobs:
         run: |
           set -euo pipefail
           mkdir -p _site/assets/img/projetos
-          cp index.html styles.css script.js perfil.jpg CNAME _site/
+          cp index.html styles.css script.js perfil.jpg curriculo.pdf CNAME _site/
           cp assets/img/projetos/*.webp _site/assets/img/projetos/
       - name: Enviar site
         uses: actions/upload-pages-artifact@7b1f4a764d45c48632c6b24a0339c27f5614fb0b # v4
