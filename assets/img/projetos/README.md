@@ -22,7 +22,7 @@ Gráficos desenhados com dados reais, não ilustrações genéricas.
   com `bolhas_xampu.py` de `estevesemf/projetos_python`.
 - `compilador.webp`: etapas de um compilador, com a análise léxica (feita no repositório
   `estevesemf/Compilador`) destacada; a árvore sintática aparece tracejada como próxima etapa.
-- `warriors-grafico.webp`: aproveitamento por temporada, de
-  `warriors/data/csv/team_season_stats.csv`.
+- `warriors-linha.webp` (25/12/2026): a linha da versão nova do Warriors, com o aproveitamento
+  de cada temporada em `warriors-v2/dados/seasons.csv`.
 
-`series.webp`, `lexer.webp` e `warriors.webp` deixaram de ser usados nos cards.
+`series.webp`, `lexer.webp`, `warriors.webp` e `warriors-grafico.webp` deixaram de ser usados nos cards.

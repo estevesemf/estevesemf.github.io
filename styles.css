@@ -1564,7 +1564,7 @@ body.edit-mode .editable-field[data-editable="true"]:focus {
 
 .project-card[data-variant="hoops"],
 .project-poster:has(.poster-art[data-variant="hoops"]) {
-  --p-canvas: #3b2c0a; --p-ink: #2a1f07; --p-surface: #fdf9ef; --p-accent: #8a5d00; --p-accent-soft: #f6e8c4;
+  --p-canvas: #0d151c; --p-ink: #0d151c; --p-surface: #fdf9ef; --p-accent: #8a5d00; --p-accent-soft: #f6e8c4;
 }
 
 .project-poster:has(.poster-art[data-variant]) {
